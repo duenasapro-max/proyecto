@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de deportes</title>
+    <style>
+        body{ font-family: Elephant; }
+        nav{ background: #98d6c5;padding: 10px;position: sticky; top: 0;}
+        nav a { color: rgb(0, 0, 0);text-decoration: none; margin: 0 15px; font-weight: bold;}
+        section{  min-height: 1100px; border-bottom: 2px solid #ffffff;padding-top: 0px;scroll-margin-top: 70px;}
+
+        body{
+            scroll-behavior: smooth;
+            background-color: rgb(255, 255, 255);
+            height: 800vh; display: grid;  place-items: center;
+        }
+        h1{
+            text-align: center;
+        }
+        nav{
+            text-align: center;
+        }
+        h2{
+            text-align: center;
+        }
+        h3{
+            text-align: center;
+        }
+        img{
+             width: 700px;
+            height: 600px;
+            mask-image: radial-gradient(
+                ellipse, black 50%, transparent 61%
+            );
+        }
+        
+        .galerias {
+            display:grid;
+            grid-template-columns: repeat(3,1fr);
+            gap:15px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .galerias img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .galerias img:hover{
+            transform: scale(1.05);
+        }
+        .card{
+        background: rgb(175, 178, 241); color:rgb(0, 0, 0);
+        padding: 10px; border-radius: 50px; text-align: left;
+        cursor: pointer; position: relative;
+        border: 1px solid rgb(0, 0, 0);
+        box-shadow: 0 0 0 rgba(5, 197, 255, 0);
+        transition: all .4s ease; 
+    }
+    .card:hover{
+        transform: translateY(-10px);
+        border-color: rgb(120, 113, 115);
+        box-shadow: 0 0 30px rgb(255, 254, 255);
+        opacity:0.6; transition:0.1s;
+    }
+   .emoji { font-size: 100px; transition: transform .4s ease; }
+    .card:hover .emoji { transform: scale(1.4) rotate(-10deg); }
+    .card p { color: #000000; font-size: 10px; margin-top: 5px; }
+
+   .tip {
+    position: absolute; bottom: 125%; left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    background: #70d1e9; color: #0f0f1a; font-weight: bold;
+    font-size: 13px; padding: 8px 12px; border-radius: 12px;
+    white-space: nowrap;
+    opacity: 0; visibility: hidden; transition: all .3s ease;
+  }
+  .card:hover .tip {
+    opacity: 1; visibility: visible;
+    transform: translateX(-50%) translateY(0);
+  }
+
+.animac{font-size:45px; display:inline-block; animation:latido 3s infinite;}
+  @keyframes latido{0%{transform:scale(1);}50%{transform:scale(1.4);}100%{transform:scale(1);}}
+
+  .animac2{font-size:70px; display:inline-block; animation:boo 1s infinite;}
+  @keyframes boo{0%{transform:rotate(10deg);}50%{transform:rotate(-20deg);}100%{transform:rotate(10deg);}}
+
+  .animac3:hover{transform:scale(1.5);}
+  
+    </style>
+</head>
+<body>
+     <h1 id="inicio" >Club de Deportes Cetis 128 - Andrea Dueñas</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#BasF">Basquetball Femenil</a>
+        <a href="#BasV">Basquetball Varonil</a>
+        <a href="#VollV">Volleyball Varonil </a>
+        <a href="#FutF">Atletismo</a>
+        <a href="#Inscripcion">Inscripcion</a>
+
+    </nav>
+    <section id="inicio">
+        <h2>Cetis 128 - Deportes </h2>
+        <div class="galerias">
+            <img src="cetis.jpeg"
+           alt="cetis">
+           <img src="Cetisss.jpeg"
+           alt="cetis">
+           <img src="Cetis333.jpeg"
+           alt="cetis">
+        </div>
+        <h1>En cetis 128, contamos con varios deportes, como lo son:</h1>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3><a href="#Inscripcion">Deseas registrarte? Haz clic aqui!</a></h3>
+           <span class="tip"><a href="#Inscripcion">Dirigirse a Registro</a></span>
+        </div>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Voleyball</h3>
+           <span class="tip"><a href="#Inscripcion">Dirigirse a Registro</a></span>
+        </div>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Futball</h3>
+           <span class="tip"><a href="#Inscripcion">Dirigirse a Registro</a></span>
+        </div>
+    
+    </section>
+    <section id="BasF">
+        <h2>Seleccion de Basquetball Femenil </h2>
+        <div class="galerias">
+         <img src="CetisFemenil.jpeg"
+           alt="Basquetfemenil">
+         <img src="CeetisFemenil2.jpeg"
+          alt="Basquetfemenil" >
+          <img src="CetisFemenil33.jpeg"
+          alt="Basquetfemenil" >
+       </div>
+       <p>Mucho orgullo han dado la sleccion de basquetball en los distintos torneos que han participado</p>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Segundo Lugar</h3>
+           <span class="tip">InterDegetis - Obregon </span>
+        </div>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Segundo lugar </h3>
+           <span class="tip">InterPrepas - Nogales </span>
+        </div>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Tercer lugar</h3>
+           <span class="tip">Conade 3x3 - Nogales </span>
+        </div>
+        <p class="animac2">🏀🏀🏀🏀</p>
+        
+    
+
+
+    </section>
+    <section id="BasV">
+        <h2>Seleccion de Basquetball Varonil </h2>
+        <div class="galerias">
+           <img  src="CetisVaronil.jpeg"
+           alt="cetis">
+           <img  src="CetisVaronil2.jpeg"
+          alt="Cetis" >
+           <img  src="CetisVaronil3.jpeg"
+          alt="Cetis" >
+        </div>
+        <p>Los niños que han representado cetis 128 en basquetball han hecho un gran esfuerzo para conseguir muchos logros</p>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Equipo de Basquetball</h3>
+           <span class="tip">Escuela destacada por su excelencia!</span>
+        </div>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Tercer Lugar</h3>
+           <span class="tip">Viajes una vez inscritos!</span>
+        </div>
+        <div class="card">
+          <div class="emoji"></div>
+          <h3>Equipo 2 de Basquetball</h3>
+           <span class="tip">Favor en el servicio social!</span>
+        </div>
+        <p class="animac">🏀🏀🏀</p>
+
+    </section>
+    <section id="VollV">
+        <h2>Seleccion de Volleyball Varonil </h2>
+        <div class="galerias">
+           <img  src="CetisVolley.jpeg"
+           alt="cetis">
+           <img  src="CetisVolley2.jpeg"
+          alt="Cetis" >
+           <img  src="CetisVolley3.jpeg"
+          alt="Cetis" >
+        </div>
+        <div class="card" class="animac">
+          <div class="emoji"></div>
+          <h3><a href="#Inscripcion">Deseas registrarte? Haz clic aqui!</a></h3>
+           <span class="tip">Favor en el servicio social!</span>
+        </div>
+        <p>Gran orgullo de cetis128 estos jovenes tan decididos y apacionados por el deporte</p>
+    </section>    
+    <section id="FutF">
+        <h2>Atletismo </h2>
+        <div class="galerias">
+           <img  src="CetisAtletismo.jpeg"
+           alt="cetis">
+           <img  src="CetisAtletismo2.jpeg"
+          alt="Cetis" >
+          <p>Con gran orgullo estos jovenes representan cetis 128 y sonora en el aspecto de Atletismo</p>
+          <div class="card">
+          <div class="emoji"></div>
+          <h3><a href="https://cetis128.edu.mx/">Visitar pagina oficial del cetis para mas informacion</a></h3>
+           <span class="tip">Favor en el servicio social!</span>
+        </div>
+        </div>
+    </section>
+    <section id="Inscripcion">
+        <h1>INSCRIPCIONES</h1>
+        <h2>Ser parte de esta gran familia es un orgullo</h2>
+        <p>En esta partre de la pgina pueden solicitar entrar a algun equipo para representar cetis128</p>
+        <p>Con mucho gusto se le revisaran para poder ingresar</p>
+
+<form style="background-color: rgb(225, 202, 255);" id="formulario" method="post">
+
+        <label for="nombre">Nombre de Alumno: </label>
+        <input type="text" id="nombre"placeholder="Nombres"> <br>
+         <label for="apellido">Apellidos de Alumno: </label>
+        <input type="text" id="apellido" name="apellido" placeholder="Apellidos" value=""/>
+        <br>
+        <h1>A que deseas inscribirte?</h1>
+        <input type="radio" id="bas" name="fav_language" value="Futbol">
+        <label for="bas">Futbol </label><br>
+        <input type="radio" id="vol" name="fav_language" value="Volleyball">
+        <label for="vol">Volleyball</label><br>
+        <input type="radio" id="bask" name="fav_language" value="Basketball">
+        <label for="bask">Basketball</label><br>
+        <h1>Cual es tu genero?</h1>
+        <input type="radio" id="homb" name="genero" value="Hombre">
+        <label for="homb">Hombre</label><br>
+        <input type="radio" id="muj" name="genero" value="Mujer">
+        <label for="muj">Mujer</label><br>
+        <button type="submit">Enviar</button>
+        </form>
+        <p id="resultado"></p>
+    </section>
+    <script>
+        document.getElementById("formulario").onsubmit = function(event) {
+    event.preventDefault();
+
+    let Nombre = document.getElementById("nombre").value;
+    let PrimerApell = document.getElementById("apellido").value;
+
+    let Especialidad = document.querySelector('input[name="fav_language"]:checked');
+    let Genero = document.querySelector('input[name="genero"]:checked');
+
+    if (Especialidad == null) {
+        document.getElementById("resultado").textContent = "Selecciona un concurso!";
+        return;
+    }
+    if (Genero == null) {
+        document.getElementById("resultado").textContent = "Selecciona un genero!";
+        return;
+    }
+
+    document.getElementById("resultado").textContent =
+        "Nombre: " + Nombre + " " + PrimerApell +
+        " | Extracurricular Seleccionado: " + Especialidad.value +
+        " | Genero: " + Genero.value;
+};
+    </script>
+
+    </section>
+</body>
+</html>
